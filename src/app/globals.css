@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+:root {
+  --elane-ivory: #f7f4ee;
+  --elane-offwhite: #faf9f6;
+  --elane-beige: #eae3d5;
+  --elane-sand: #d6cbb8;
+  --elane-taupe: #7a746b;
+  --elane-charcoal: #1c1b19;
+  --elane-charcoal-soft: #2b2927;
+  --elane-border: #e2dacb;
+}
+
+@theme inline {
+  --color-ivory: var(--elane-ivory);
+  --color-offwhite: var(--elane-offwhite);
+  --color-beige: var(--elane-beige);
+  --color-sand: var(--elane-sand);
+  --color-taupe: var(--elane-taupe);
+  --color-charcoal: var(--elane-charcoal);
+  --color-charcoal-soft: var(--elane-charcoal-soft);
+  --color-border: var(--elane-border);
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--elane-offwhite);
+  color: var(--elane-charcoal);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: var(--elane-charcoal);
+  color: var(--elane-ivory);
+}
+
+/* Custom subtle scrollbars for drawers */
+.elane-scroll::-webkit-scrollbar {
+  width: 5px;
+}
+
+.elane-scroll::-webkit-scrollbar-track {
+  background: var(--elane-ivory);
+}
+
+.elane-scroll::-webkit-scrollbar-thumb {
+  background: var(--elane-sand);
+}
